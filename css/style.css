@@ -373,3 +373,35 @@ footer {
         max-width: 260px;
     }
 }
+
+.evidence-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 22px;
+}
+
+.evidence-item {
+    margin: 0;
+}
+
+.evidence-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.evidence-item figcaption {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .evidence-gallery {
+        grid-template-columns: 1fr;
+    }
+}
