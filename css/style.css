@@ -492,3 +492,40 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+.who-layout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.who-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.who-image {
+    width: 220px;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.who-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: unset;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+    .who-layout {
+        flex-direction: column;
+    }
+
+    .who-image {
+        width: 100%;
+        max-width: 260px;
+    }
+}
